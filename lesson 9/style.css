@@ -1,0 +1,394 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box ;
+}
+.container {
+    width: 1440px;
+    margin: auto;
+    border: 1px solid black;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header ul{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+header img{
+    margin-left: 100px; 
+}
+.buttons {
+   display: flex;
+    gap: 20px;
+    margin-right: 100px;
+}
+.buttons button{
+    width: 100px;
+    height: 40px;
+    border: none ;
+    border-radius: 12px;
+}
+.buttons button:hover{
+    cursor: pointer;
+    background-color: #4D77FF;
+    color: white;
+}
+.header ul li:hover{
+    color: #4D77FF;
+}
+.hero{
+    display:flex;
+    justify-content: space-between;
+}
+.text{
+    margin-top: 100px;
+    margin-left: 100px;
+}
+
+.text h1{
+    font-size: 54px;
+    font-weight: 700;
+  
+}
+.text p {
+    font-size: 14px;
+      margin-top: 26px;
+}
+.text button{
+   margin-top: 26px;
+   border: none;
+     width: 150px;
+    height: 50px;
+    border-radius: 12px;
+}
+.text button:hover{
+    cursor: pointer;
+    background-color: #4D77FF;
+    color: white;
+}
+@media (max-width: 480px) {
+  .container {
+    width: 90%;
+  }
+}
+.fast ul{
+     list-style: none;
+     font-size: 14px;
+}
+.fast ul:hover{
+    cursor: pointer;
+    color: #4D77FF;
+}
+.fast{
+  justify-items: center;
+  margin-top:100px;
+}
+.fast h1{
+    font-size: 32px;
+    font-weight: 700;
+}
+.cards{
+    margin-top: 50px;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+.card{
+    width: 287px;
+    height: 226px;
+    border: 1px solid black;
+    border-top: 2px solid blue;
+    box-shadow:  0px 10px 40px 0px #1212121A;
+    justify-items: center;
+    border-bottom-left-radius: 6px ;
+    border-bottom-right-radius: 6px;
+}
+.card h3{
+    font-size: 14px;
+    font-weight: 700;
+    margin: 14px 69px 12px 40px;
+    
+}
+.card p{
+    font-size: 12px;
+    margin: 12px 54px 50px 40px;
+    color:  #696969;
+}
+.card img{
+    margin-top: 50px;
+    margin-left: 40px;
+    margin-bottom: 14px;
+}
+.find-doctor{
+    display: flex;
+    justify-items: center;
+}
+.img-mans{
+    width: 202px;
+    height: 256px;
+    margin-bottom: -400px;
+    margin-left: -90px;
+}
+.img-girl{
+    width: 516px;
+    height: 609px;
+}
+.text-doctor{
+    margin: 160px 111px 208px 100px;
+}
+.text-doctor ul{
+    list-style: none;
+    font-size: 14px;
+}
+.text-doctor ul:hover{
+    cursor: pointer;
+    color: #4D77FF;
+}
+.text-doctor h1{
+    font-size:32px ;
+    font-weight: 700;
+    margin-top: 10px;
+}
+.text-doctor p{
+    font-size: 14px;
+    color:  #696969;
+    margin-top: 26px;
+}
+.text-doctor h5{
+    font-size: 14px;
+    font-weight: 600;
+}
+.h51{
+    margin-top: 26px;
+}
+.h52{
+    margin-top: 14px;
+}
+.text-doctor button{
+    margin-top: 26px;
+    width: 200px;
+    height: 52px;
+    border: none;
+    border-radius: 10px;
+}
+.text-doctor button:hover{
+     cursor: pointer;
+    background-color: #4D77FF;
+    color: white;
+}
+.tick1{
+    margin-bottom: -50px;
+    margin-left: -30px;
+}
+.tick2{
+    margin-bottom: -80px;
+    margin-left: -30px;
+}
+.shedule{
+    display: flex;
+}
+.text-girls{
+    margin: 152px 179px 189px 70px;
+}
+.img-girls{
+    margin: 162px 0px 166px 108px;
+}
+.text-girls ul{
+    margin-bottom: 10px;
+    list-style: none;
+    font-size: 14px;
+}
+.text-girls ul:hover{
+    cursor: pointer;
+    color: #4D77FF;
+}
+.text-girls h1{
+    margin-bottom: 26px;
+    font-size: 32px;
+    font-weight: 700;
+}
+.text-girls p{
+    margin-bottom: 26px;
+    font-size: 14px;
+    color: #696969;
+}
+.text-girls h5{
+    font-size: 14px;
+}
+.text-girls button{
+    width:236px ;
+    height: 52px;
+    border: none;
+    border-radius: 10px;
+}
+.text-girls button:hover{
+    cursor: pointer;
+    background-color: #4D77FF;
+    color: white;
+}
+.h53{
+margin-bottom: 14px;
+}
+.h54{
+    margin-bottom: 28px;
+}
+.tick3{
+    margin-bottom: -25px;
+    margin-left: -30px;
+}
+.tick4{
+    margin-bottom: -55px;
+    margin-left: -30px;
+}
+.rating{
+    justify-items: center;
+}
+.rating-text{
+    margin-bottom: 50px;
+    justify-items: center;
+}
+.rating-text ul{
+    list-style: none;
+    margin-bottom: 10px;
+    font-size: 14px; 
+}
+.rating-text ul:hover{
+    cursor: pointer;
+    color: #4D77FF;
+}
+.rating-text h1{
+    font-size: 32px;
+    font-weight: 700;
+}
+.rating-cards{
+    display: flex;
+    gap: 30px;
+}
+.rating-card{
+    width: 287px;
+    height: 193px;
+    border: 1px solid black;
+    border-top: 2px solid blue;
+    box-shadow:  0px 10px 40px 0px #1212121A;
+    justify-items: center;
+    border-bottom-left-radius: 6px ;
+    border-bottom-right-radius: 6px;
+}
+.rating-card h1{
+    font-size: 32px;
+    font-weight: 700;
+    margin: 50px 101.5px 12px 101.5px;
+}
+.rating-card h4{
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.rating-card p{
+    font-size: 12px;
+    color:  #696969;
+}
+.us{
+    margin: 141px 420px 50px 520px;
+    justify-items: center;
+}
+.us h1{
+    margin-bottom: 11px;
+    font-size: 32px;
+    font-weight: 700;
+}
+.us p{
+    font-size: 14px;
+    font-weight: 400;
+}
+.doctor-service{
+    display: flex;
+}
+
+.card-doctor{
+    margin: 166px 132px 0px 150px;
+    width: 1100px;
+    height: 363px;
+    border: 1px solid blue;
+}
+.card-doctor img{
+    margin-top: -100px;
+    margin-left: -100px;
+}
+.p1{
+    margin: 140px 129px 134px 134px;
+    font-size: 25px;
+    font-weight: 400;
+}
+.doc-text h4{
+    margin-left: 135px;
+
+    font-size: 20px;
+    font-weight: 700;
+}
+.p2{
+    margin-left:135px ;
+    margin-bottom: 14px;
+    font-size: 14px;
+    color: #696969;
+}
+footer{
+    margin: 221px 114px 104px 100px;
+}
+.first{
+    justify-content: space-between;
+    display: flex;
+}
+.first h1{
+
+    margin-right: 490px;
+    font-size: 24px;
+    font-weight: 700;
+}
+.span{
+    color: blue;
+}
+.first h4{
+    font-size: 20px;
+    font-weight: 700;
+}
+.first h4:hover{
+    cursor: pointer;
+    color: #4D77FF;
+}
+.second{
+    display: flex;
+}
+.second p{
+    font-size: 14px;
+    margin-right: 150px;
+    font-weight: 400;
+    color:#121212;
+}
+.ul{
+    margin-left: 190px;
+    display: flex;
+    list-style: none;
+    color: ;
+}
+.li1{
+    
+}
+.li2{
+    margin-left:30px ;
+}
+.li3{
+    margin-left: 85px;
+}
+
+
+.logotyps{
+    margin-left: 20px;
+    display: flex;
+    width: 30px;
+    height: 30px;
+}
